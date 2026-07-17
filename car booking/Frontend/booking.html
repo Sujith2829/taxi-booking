@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Ride</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="form-page">
+    <h2>Book a Taxi</h2>
+    <form id="bookingForm">
+      <input type="number" id="booking_id" placeholder="Booking ID" required />
+      <input type="text" id="customer_name" placeholder="Customer Name" required />
+      <input type="text" id="driver_name" placeholder="Driver Name" required />
+      <input type="text" id="pickup_location" placeholder="Pickup Location" required />
+      <input type="text" id="drop_location" placeholder="Drop Location" required />
+      <input type="date" id="booking_date" required />
+      <input type="number" id="fare" placeholder="Fare" required />
+      <select id="ride_status">
+        <option>Requested</option>
+        <option>Accepted</option>
+        <option>In Progress</option>
+        <option>Completed</option>
+        <option>Cancelled</option>
+      </select>
+      <button type="submit">Book Ride</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

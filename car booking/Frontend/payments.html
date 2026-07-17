@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payments</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="form-page">
+    <h2>Payment Page</h2>
+    <form id="paymentForm">
+      <input type="number" id="payment_id" placeholder="Payment ID" required />
+      <input type="number" id="booking_id" placeholder="Booking ID" required />
+      <input type="text" id="customer_name" placeholder="Customer Name" required />
+      <input type="number" id="amount" placeholder="Amount" required />
+      <select id="payment_method">
+        <option>UPI</option>
+        <option>Credit Card</option>
+        <option>Debit Card</option>
+        <option>Wallet</option>
+        <option>Cash</option>
+      </select>
+      <input type="text" id="payment_status" placeholder="Payment Status" value="Success" required />
+      <input type="text" id="transaction_id" placeholder="Transaction ID" required />
+      <input type="date" id="payment_date" required />
+      <button type="submit">Pay Now</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
